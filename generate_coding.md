@@ -2,9 +2,11 @@
 Generates coding sheets for a rumor, assigning tweets based on the loads specified in a coder_assignments csv file.
 
 <h2>Usage</h2>
-<h3>The two essential things to specify when calling this command are:</h3>
+<h3>Parameters:</h3>
 
 **1. The number of coders which should be assigned to each tweet.**
+
+_**Required**_
 
 To specify this simply pass an integer using the **--coders_per** parameter:
 
@@ -13,6 +15,8 @@ To specify this simply pass an integer using the **--coders_per** parameter:
 ***
 
 **2. The how many tweets should be assigned to each coder.**
+
+_**Required**_
 
 To specify this, you should construct a CSV file using the following format:
 
