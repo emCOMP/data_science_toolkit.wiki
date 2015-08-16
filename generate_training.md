@@ -4,9 +4,9 @@ This action generates a sample of tweets from the specified rumor for training, 
 <h2>Usage</h2>
 <h3>Parameters:</h3>
 
-**1. How many tweets you would like in the training sample.**
+**1. How many tweets you would like in the training sample.** _(optional)_
 
-_This parameter is optional, and will default to 80 if it is not passed._
+_(Defaults to 80)_
 
 Passed as an integer using the **-ss** or **--sample_size** parameter:
 
@@ -14,9 +14,9 @@ Passed as an integer using the **-ss** or **--sample_size** parameter:
 
 ***
 
-**2. The minimum edit-distance between each tweet.**
+**2. The minimum edit-distance between each tweet.** _(optional)_
 
-_This parameter is optional, and will default to 40 if it is not passed._
+_(Defaults to 40)_
 
 Passed as an integer using the **-ed** or **--edit_distance** parameter:
 
