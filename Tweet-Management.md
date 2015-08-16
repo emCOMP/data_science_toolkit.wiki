@@ -3,7 +3,7 @@ Manages the movement of tweets through the qualitative coding pipeline.
 
 <h2>Usage</h2>
 
-All built-in tweet management functionality can be accessed through the **manage_tweets.py** script located:
+All built-in tweet management functionality can be accessed through the **manage_tweets.py** script located in:
 
     data_science_toolkit/package/manage_tweets.py
 
