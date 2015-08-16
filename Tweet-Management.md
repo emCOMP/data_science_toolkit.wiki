@@ -9,7 +9,7 @@ This will generate a training sheet for the Hadley rumor containing 80 tweets.
 
 ***
 
-<h2>AVALIABLE ACTIONS:</h2>
+<h2>Available Actions:</h2>
 
 * **compress:** Locates all unique tweets by mapping duplicate tweets and retweets to an original tweet, and storing these mappings in a rumor_compression database.
 
