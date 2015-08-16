@@ -1,4 +1,3 @@
-<h1>Tweet Management</h1>
 <h2>Usage:</h2>
     python manage_tweets.py EVENT RUMOR ACTION --options
 
@@ -16,7 +15,7 @@ This will generate a training sheet for the Hadley rumor containing 80 tweets.
 * **generate_training:**
 Generates a sample of tweets from the specified rumor for training.
 
-* **generate_coding:**
+* **[generate_coding](https://github.com/emCOMP/data_science_toolkit/wiki/generate_coding):**
 Generates coding sheets for the specified rumor, assigning tweets based on the loads specified in a coder_assignments csv file.
 
 * **generate_adjudication:**
