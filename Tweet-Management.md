@@ -28,7 +28,7 @@ This will generate a training sheet for the Hadley rumor containing 80 tweets.
 
 <h2>Available Actions:</h2>
 
-* **compress:** Locates all unique tweets by mapping duplicate tweets and retweets to an original tweet, and storing these mappings in a rumor_compression database.
+* **[compress](https://github.com/emCOMP/data_science_toolkit/wiki/compress):** Locates all unique tweets by mapping duplicate tweets and retweets to an original tweet, and storing these mappings in a rumor_compression database.
 
 * **[generate_training](https://github.com/emCOMP/data_science_toolkit/wiki/generate_training):**
 Generates a sample of tweets from the specified rumor for training.
