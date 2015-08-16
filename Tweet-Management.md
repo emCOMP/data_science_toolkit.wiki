@@ -39,7 +39,7 @@ Generates coding sheets for the specified rumor, assigning tweets based on the l
 * **[generate_adjudication](https://github.com/emCOMP/data_science_toolkit/wiki/generate-adjudication):**
 Generates adjudication sheets for the specified level of codes (first-level codes only, both, or second-level codes only).
 
-* **upload_adjudication:**
+* **[upload_adjudication](https://github.com/emCOMP/data_science_toolkit/wiki/upload_adjudication):**
 Uploads adjudication sheets to the database.
 
 * **propagate_codes:**
