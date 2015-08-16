@@ -7,6 +7,7 @@ Generates adjudication sheets for a rumor, for a specified 'level of adjudicatio
 **1. The 'adjudication level' for which to generate sheets.**
 
 There are three 'adjudication levels':
+
 1. Tweets Requiring Adjudication on First-Level Codes Only _'first'_
 2. Tweets Requiring Adjudication on Both Levels _'both'_
 3. Tweets Requiring Adjudication on Second-Level Codes Only _'second'_
