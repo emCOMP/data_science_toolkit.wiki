@@ -4,7 +4,7 @@ Generates adjudication sheets for a rumor, for a specified 'level of adjudicatio
 <h2>Usage</h2>
 <h3>The two essential things to specify when calling this command are:</h3>
 
-**1. The 'adjudication level' for which to generate sheets.**
+**1. The 'adjudication level' for which to generate sheets.** _(required)_
 
 There are three 'adjudication levels':
 
@@ -18,7 +18,7 @@ To specify this pass the appropriate string from the list above using the **-al*
 
 ***
 
-**2. The how many tweets should be assigned to each adjudicator.**
+**2. The how many tweets should be assigned to each adjudicator.** _(required)_
 
 To specify this, you should construct a CSV file using the following format:
 
@@ -27,7 +27,7 @@ To specify this, you should construct a CSV file using the following format:
     adj_name2, percentage
     ...
 
-_This format is the same as the CSV file used for generating coding sheets. Please see [here](https://github.com/emCOMP/data_science_toolkit/wiki/generate_coding#the-two-essential-things-to-specify-when-calling-this-command-are) for more details._
+_This format is the same as the CSV file used for generating coding sheets. Please see [here](https://github.com/emCOMP/data_science_toolkit/wiki/generate_coding#parameters) for more details._
 ***
 
 By default the csv will be read from:
