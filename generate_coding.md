@@ -2,7 +2,7 @@
 Generates coding sheets for a rumor, assigning tweets based on the loads specified in a coder_assignments csv file.
 
 <h2>Usage</h2>
-**The two essential things to specify when calling this command are:**
+<h3>The two essential things to specify when calling this command are:</h3>
 
 **1. The number of coders which should be assigned to each tweet.**
 
