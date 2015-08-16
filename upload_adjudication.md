@@ -3,6 +3,9 @@
 Uploads codes from adjudication sheets to the database.
 
 <h2>Usage</h2>
+
+There is no need to combine adjudication sheets into one big sheet. Simply place all of the CSV files into a single directory and call the script. (The script will attempt to only import your CSV files, but it is still recommended that you place your adjudication CSVs and **nothing else** in the directory).
+
 <h3>Parameters:</h3>
 
 By default the CSVs will be read from:
