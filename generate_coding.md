@@ -1,4 +1,4 @@
-<h1>generate_coding</h1>
+<h2>Function</h2>
 Generates coding sheets for a rumor, assigning tweets based on the loads specified in a coder_assignments csv file.
 
 <h2>Usage</h2>
