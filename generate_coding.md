@@ -4,9 +4,7 @@ Generates coding sheets for a rumor, assigning tweets based on the loads specifi
 <h2>Usage</h2>
 <h3>Parameters:</h3>
 
-**1. The number of coders which should be assigned to each tweet.**
-
-_**Required**_
+**1. The number of coders which should be assigned to each tweet.** _(required)_
 
 To specify this simply pass an integer using the **--coders_per** parameter:
 
@@ -14,9 +12,7 @@ To specify this simply pass an integer using the **--coders_per** parameter:
 
 ***
 
-**2. The how many tweets should be assigned to each coder.**
-
-_**Required**_
+**2. The how many tweets should be assigned to each coder.** _(required)_
 
 To specify this, you should construct a CSV file using the following format:
 
