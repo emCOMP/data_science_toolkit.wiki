@@ -8,9 +8,9 @@ Generates adjudication sheets for a rumor, for a specified 'level of adjudicatio
 
 There are three 'adjudication levels':
 
-1. Tweets Requiring Adjudication on First-Level Codes Only _'first'_
-2. Tweets Requiring Adjudication on Both Levels _'both'_
-3. Tweets Requiring Adjudication on Second-Level Codes Only _'second'_
+1. Tweets Requiring Adjudication on First-Level Codes Only **'first'**
+2. Tweets Requiring Adjudication on Both Levels **'both'**
+3. Tweets Requiring Adjudication on Second-Level Codes Only **'second'**
 
 To specify this pass the appropriate string from the list above using the **-al** or **--adjudication_level** parameters:
 
