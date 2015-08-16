@@ -5,4 +5,4 @@ Welcome to the wiki!
 
 Please see below for instructions:
 
-* Tweet Management
+* [Tweet Management](https://github.com/emCOMP/data_science_toolkit/wiki/Tweet-Management)
