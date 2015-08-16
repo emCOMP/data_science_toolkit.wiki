@@ -1,7 +1,22 @@
-<h2>Usage:</h2>
-    python manage_tweets.py EVENT RUMOR ACTION --options
+<h2>Purpose</h2>
+Manages the movement of tweets through the qualitative coding pipeline.
 
-<h2>Example:</h2>
+<h2>Usage</h2>
+
+All built-in tweet management functionality can be accessed through the **manage_tweets.py** script located:
+
+    data_science_toolkit/package/manage_tweets.py
+
+The script should be called from the terminal, passing parameters to the script like so:
+
+    python manage_tweets.py ACTION EVENT RUMOR --other_options
+
+**ACTION** is one of the available actions listed [below](https://github.com/emCOMP/data_science_toolkit/wiki/Tweet-Management#available-actions).
+**EVENT** is the event name (this must be the same as the database name for the event).
+**RUMOR** is the name of the rumor (must match the rumor name in the database).
+**--other_options** is any number of extra parameters. (These options are specific to each action so please see the wiki-page/documentation for your desired action for more information).
+
+<h3>Example</h3>
     python manage_tweets.py sydneysiege hadley generate_training -ss 80
 
 This will generate a training sheet for the Hadley rumor containing 80 tweets.
@@ -18,7 +33,7 @@ Generates a sample of tweets from the specified rumor for training.
 * **[generate_coding](https://github.com/emCOMP/data_science_toolkit/wiki/generate_coding):**
 Generates coding sheets for the specified rumor, assigning tweets based on the loads specified in a coder_assignments csv file.
 
-* **generate_adjudication:**
+* **[generate_adjudication](https://github.com/emCOMP/data_science_toolkit/wiki/generate-adjudication):**
 Generates adjudication sheets for the specified level of codes (first-level codes only, both, or second-level codes only).
 
 * **upload_adjudication:**
