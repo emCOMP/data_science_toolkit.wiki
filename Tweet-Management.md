@@ -12,8 +12,11 @@ The script should be called from the terminal, passing parameters to the script 
     python manage_tweets.py ACTION EVENT RUMOR --other_options
 
 **ACTION** is one of the available actions listed [below](https://github.com/emCOMP/data_science_toolkit/wiki/Tweet-Management#available-actions).
+
 **EVENT** is the event name (this must be the same as the database name for the event).
+
 **RUMOR** is the name of the rumor (must match the rumor name in the database).
+
 **--other_options** is any number of extra parameters. (These options are specific to each action so please see the wiki-page/documentation for your desired action for more information).
 
 <h3>Example</h3>
