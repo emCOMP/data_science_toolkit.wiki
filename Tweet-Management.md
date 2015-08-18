@@ -20,7 +20,7 @@ The script should be called from the terminal, passing parameters to the script 
 **--other_options** is any number of extra parameters. (These options are specific to each action so please see the wiki-page/documentation for your desired action for more information).
 
 <h3>Example</h3>
-    python manage_tweets.py sydneysiege hadley generate_training -ss 80
+    python manage_tweets.py generate_training sydneysiege hadley -ss 80
 
 This will generate a training sheet for the Hadley rumor containing 80 tweets.
 
