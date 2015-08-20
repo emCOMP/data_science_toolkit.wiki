@@ -12,7 +12,7 @@ By default the CSVs will be read from:
 
     data_science_toolkit/package/IO/IMPORT
 
-But an alternate path can be specified with the **-sd** or **--sheet_dir** parameters:
+But an alternate path can be specified with the **-ud** or **--upload_dir** parameters:
 
     python manage_tweets.py upload_adjudication sydneysiege hadley -sd /path/to/my/directory/
 
