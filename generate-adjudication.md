@@ -2,9 +2,8 @@
 Generates adjudication sheets for a rumor, for a specified 'level of adjudication' assigning tweets based on the loads specified in a adjudicator_assignments csv file.
 
 <h2>Usage</h2>
-<h3>Parameters:</h3>
 
-**1. The 'adjudication level' for which to generate sheets.** _(required)_
+**1. The 'adjudication level' for which to generate sheets.** _(required parameter)_
 
 There are three 'adjudication levels':
 
