@@ -42,5 +42,5 @@ Generates adjudication sheets for the specified level of codes (first-level code
 * **[upload_adjudication](https://github.com/emCOMP/data_science_toolkit/wiki/upload_adjudication):**
 Uploads adjudication sheets to the database.
 
-* **propagate_codes:**
+* **[propagate_codes](https://github.com/emCOMP/data_science_toolkit/wiki/propagate_codes):**
 Propagates codes from the code_comparison database to the event database. (Applies codes from each unique tweet to all duplicates of that tweet).
