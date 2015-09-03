@@ -44,3 +44,6 @@ Uploads adjudication sheets to the database.
 
 * **[propagate_codes](https://github.com/emCOMP/data_science_toolkit/wiki/propagate_codes):**
 Propagates codes from the code_comparison database to the event database. (Applies codes from each unique tweet to all duplicates of that tweet).
+
+* **[upload_coding](https://github.com/emCOMP/data_science_toolkit/wiki/upload_coding):**
+Uploads the codes after each coder has finished with their individual sheet. This must be done before the adjudication sheets can be created.
