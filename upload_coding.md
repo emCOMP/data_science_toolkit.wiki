@@ -12,9 +12,9 @@ By default the CSVs will be read from:
 
     data_science_toolkit/package/IO/IMPORT
 
-This action does not require any additional parameters, simply call the script passing the ACTION, EVENT, and RUMOR as normal:
+This action requires one additional parameter, which is how many people coded each individual tweet. Call the script passing the ACTION, EVENT, and RUMOR as normal, and then add --coders_per (number of coders) parameter:
 
-    python manage_tweets.py upload_coding china_explosion china_pentagon
+    python manage_tweets.py upload_coding china_explosion china_pentagon --coders_per 2
 
 <h2>Output</h2>
 _(No output)_
