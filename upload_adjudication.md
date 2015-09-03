@@ -12,9 +12,24 @@ By default the CSVs will be read from:
 
     data_science_toolkit/package/IO/IMPORT
 
+
 But an alternate path can be specified with the **-ud** or **--upload_dir** parameters:
 
     python manage_tweets.py upload_adjudication sydneysiege hadley -sd /path/to/my/directory/
+
+**1. The 'adjudication level' for which to generate sheets.** _(required parameter)_
+
+There are three 'adjudication levels':
+
+1. Tweets Requiring Adjudication on First-Level Codes Only **'first'**
+2. Tweets Requiring Adjudication on Both Levels **'both'**
+3. Tweets Requiring Adjudication on Second-Level Codes Only **'second'**
+
+To specify this pass the appropriate string from the list above using the **-al** or **--adjudication_level** parameters:
+
+    python manage_tweets.py upload_adjudication sydneysiege hadley -al 'both'
+
+***
 
 <h2>Output</h2>
 _(No output)_
